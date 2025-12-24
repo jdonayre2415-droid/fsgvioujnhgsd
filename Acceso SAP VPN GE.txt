@@ -1,0 +1,28 @@
+Office :(
+
+route add 172.27.2.0 mask 255.255.255.0 192.168.10.1
+
+
+Home :)
+
+route add 13.77.76.0 mask 255.255.255.0 192.168.18.1
+
+on iphone
+
+route add 13.77.76.0 mask 255.255.255.0 172.20.10.1
+
+GE OFFICE BRASIL
+
+route add 13.77.76.0 mask 255.255.255.0 172.23.0.1
+
+BRASIL SAO PAULO
+
+route add 13.77.76.0 mask 255.255.255.0 172.0.0.1
+
+BRASIL RIO
+
+route add 13.77.76.0 mask 255.255.255.0 10.125.128.1
+
+
+
+route add 13.77.76.0 mask 255.255.255.0 10.125.216.1
